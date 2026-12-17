@@ -1,0 +1,3415 @@
+
+/* ===================================
+   EDURELAY — HOMEPAGE STYLES
+   Brand: Navy, Gold, White and Grey
+=================================== */
+
+.app {
+  min-height: 100vh;
+  background: var(--white);
+}
+
+/* Navigation */
+.navbar {
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links,
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.btn {
+  border: none;
+  border-radius: 7px;
+  padding: 12px 21px;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-block;
+  transition: 0.2s ease;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+.btn-outline:hover {
+  background: var(--background);
+}
+
+.btn-primary {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--gold);
+  color: var(--navy);
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--navy);
+  font-size: 26px;
+}
+
+/* Hero section */
+.hero {
+  padding: 100px 7%;
+  background: var(--background);
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: var(--white);
+  color: var(--navy);
+  border: 1px solid var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  color: var(--navy);
+  margin: 0 0 22px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hero-visual {
+  min-height: 360px;
+  border-radius: 24px;
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  color: var(--white);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.hero-visual h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.hero-visual p {
+  color: var(--white);
+  line-height: 1.7;
+}
+
+/* Search */
+.search-section {
+  padding: 0 7%;
+  margin-top: -35px;
+  position: relative;
+  z-index: 2;
+}
+
+.search-box {
+  background: var(--white);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 15px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: var(--gold);
+}
+
+/* Shared section headings */
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* Features */
+.features {
+  padding: 85px 7%;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card,
+.market-card {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--white);
+  transition: 0.2s ease;
+}
+
+.feature-card:hover,
+.market-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.feature-icon,
+.market-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.feature-card h3,
+.market-card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.feature-card p,
+.market-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Tutor marketplace */
+.marketplace-section {
+  padding: 85px 7%;
+  background: var(--white);
+}
+
+.marketplace-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.market-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.market-label {
+  color: var(--navy);
+  background: var(--background);
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.market-card > .btn {
+  margin-top: auto;
+}
+
+/* Courses */
+.courses-section {
+  padding: 85px 7%;
+  background: var(--background);
+}
+
+.courses-section .market-card {
+  background: var(--white);
+}
+
+.course-bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.course-bottom strong {
+  color: var(--navy);
+  font-size: 14px;
+}
+
+/* How EduRelay works */
+.how-section {
+  padding: 85px 7%;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.step-card {
+  padding: 28px;
+  border-radius: 14px;
+  background: var(--background);
+  border: 1px solid var(--border);
+}
+
+.step-card > span {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--gold);
+}
+
+.step-card h3 {
+  color: var(--navy);
+  margin: 18px 0 10px;
+}
+
+.step-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Footer */
+.footer {
+  padding: 40px 7%;
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+}
+
+.footer p {
+  font-size: 13px;
+  color: var(--white);
+  line-height: 1.7;
+}
+
+/* Mobile navigation */
+.mobile-menu {
+  display: none;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 75px 5%;
+    gap: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .navbar {
+    height: 70px;
+  }
+
+  .nav-links,
+  .nav-actions {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    padding: 24px 6%;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .mobile-menu a {
+    color: var(--navy);
+    font-weight: 600;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+  }
+
+  .hero-visual {
+    min-height: 240px;
+  }
+
+  .search-section {
+    padding: 0 6%;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .features,
+  .marketplace-section,
+  .courses-section,
+  .how-section {
+    padding: 65px 6%;
+  }
+
+  .feature-grid,
+  .marketplace-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+}
+
+/* ===================================
+   EDURELAY AUTHENTICATION
+=================================== */
+
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(18, 59, 105, 0.72);
+  overflow-y: auto;
+}
+
+.auth-modal {
+  position: relative;
+  width: min(100%, 520px);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  padding: 32px 28px;
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: 0 20px 60px rgba(18, 59, 105, 0.25);
+}
+
+.auth-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--navy);
+  font-size: 25px;
+}
+
+.auth-brand {
+  margin-bottom: 8px;
+  color: var(--navy);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.auth-brand span {
+  color: var(--gold);
+}
+
+.auth-intro {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.account-greeting {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.auth-modal [data-amplify-authenticator] {
+  --amplify-components-authenticator-router-box-shadow: none;
+  --amplify-components-authenticator-router-border-width: 0;
+  --amplify-components-authenticator-form-padding: 20px 0;
+  --amplify-components-button-primary-background-color: var(--navy);
+  --amplify-components-tabs-item-active-color: var(--navy);
+  --amplify-components-tabs-item-active-border-color: var(--gold);
+  --amplify-components-button-link-color: var(--navy);
+}
+
+.auth-modal .amplify-button--primary {
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.auth-modal .amplify-button--primary:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+.auth-success {
+  padding: 24px 10px 10px;
+  text-align: center;
+}
+
+.auth-success-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--navy);
+  border: 2px solid var(--gold);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.auth-success h2 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.auth-success p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.auth-success .auth-user {
+  color: var(--navy);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  margin: 16px 0 22px;
+}
+
+.auth-success .btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+  .auth-overlay {
+    padding: 12px;
+  }
+
+  .auth-modal {
+    padding: 28px 18px;
+    max-height: calc(100vh - 24px);
+  }
+}
+
+/* ===================================
+   EDURELAY STUDENT AND TUTOR PROFILES
+=================================== */
+
+.profile-setup {
+  width: 100%;
+  color: var(--text);
+}
+
+.profile-setup h2 {
+  color: var(--navy);
+  font-size: 25px;
+  line-height: 1.3;
+  margin: 10px 0;
+}
+
+.profile-setup > p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.profile-step-label {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.profile-description {
+  margin-bottom: 24px;
+}
+
+.profile-field-label {
+  display: block;
+  margin: 17px 0 8px;
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.profile-input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  outline: none;
+  color: var(--text);
+  background: var(--white);
+}
+
+.profile-input:focus {
+  border-color: var(--gold);
+}
+
+.profile-input:disabled {
+  background: var(--background);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.profile-role-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.profile-role-card {
+  min-width: 0;
+  padding: 17px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--text);
+  transition: 0.2s ease;
+}
+
+.profile-role-card.selected {
+  border: 2px solid var(--gold);
+  background: var(--background);
+}
+
+.profile-role-card strong {
+  color: var(--navy);
+  font-size: 15px;
+}
+
+.profile-role-card small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.profile-role-icon {
+  font-size: 26px;
+}
+
+.profile-submit {
+  width: 100%;
+  margin-top: 24px;
+}
+
+.profile-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.profile-error {
+  color: #B42318 !important;
+  font-size: 13px !important;
+  line-height: 1.6;
+}
+
+.profile-note {
+  margin-top: 18px;
+  font-size: 12px !important;
+  text-align: center;
+}
+
+.profile-loader {
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 480px) {
+  .profile-role-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-setup h2 {
+    font-size: 22px;
+  }
+}
+
+/* ===================================
+   EDURELAY ROLE-BASED DASHBOARDS
+=================================== */
+
+.dashboard-page {
+  min-height: 75vh;
+  padding: 65px 7% 85px;
+  background: var(--background);
+}
+
+.dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 35px;
+  border-radius: 16px;
+  background: var(--navy);
+  color: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.dashboard-eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.dashboard-welcome h1 {
+  color: var(--white);
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 13px 0;
+}
+
+.dashboard-welcome p {
+  max-width: 620px;
+  color: var(--white);
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.dashboard-role {
+  flex-shrink: 0;
+  padding: 12px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dashboard-section-heading {
+  margin: 50px 0 25px;
+}
+
+.dashboard-section-heading h2 {
+  color: var(--navy);
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.dashboard-section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dashboard-card {
+  min-height: 255px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 26px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.dashboard-card-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--background);
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.dashboard-card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin: 4px 0 10px;
+}
+
+.dashboard-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.dashboard-card .btn {
+  margin-top: auto;
+}
+
+.dashboard-status {
+  display: inline-block;
+  margin-top: auto;
+  padding: 8px 12px;
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  color: var(--navy);
+  background: var(--background);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dashboard-profile {
+  margin-top: 35px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--white);
+}
+
+.dashboard-profile h2 {
+  color: var(--navy);
+  font-size: 23px;
+  margin: 10px 0 20px;
+}
+
+.dashboard-profile-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dashboard-profile-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-profile-details span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.dashboard-profile-details strong {
+  color: var(--navy);
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-page {
+    padding: 50px 5%;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-page {
+    padding: 35px 6% 60px;
+  }
+
+  .dashboard-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+  }
+
+  .dashboard-grid,
+  .dashboard-profile-details {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .dashboard-card {
+    min-height: 220px;
+  }
+}
+
+/* ===================================
+   EDURELAY TUTOR PROFILE MANAGEMENT
+=================================== */
+
+.tutor-form-section {
+  margin-top: 50px;
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.tutor-form-heading {
+  margin-bottom: 30px;
+}
+
+.tutor-form-heading h2 {
+  margin: 10px 0;
+  color: var(--navy);
+  font-size: 27px;
+}
+
+.tutor-form-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tutor-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.tutor-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tutor-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.tutor-form-field label {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tutor-form-field input,
+.tutor-form-field textarea,
+.tutor-form-field select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--white);
+  color: var(--text);
+  outline: none;
+}
+
+.tutor-form-field input:focus,
+.tutor-form-field textarea:focus,
+.tutor-form-field select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(214, 173, 85, 0.14);
+}
+
+.tutor-form-field textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.7;
+}
+
+.tutor-form-field small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.tutor-availability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tutor-availability input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--navy);
+}
+
+.tutor-save-button {
+  align-self: flex-start;
+  min-width: 210px;
+}
+
+.tutor-success-message {
+  padding: 12px 15px;
+  border-left: 3px solid var(--gold);
+  background: var(--background);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+  .tutor-form-section {
+    padding: 22px 17px;
+  }
+
+  .tutor-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tutor-form-heading h2 {
+    font-size: 23px;
+  }
+
+  .tutor-save-button {
+    width: 100%;
+  }
+}
+
+/* ===================================
+   EDURELAY LIVE TUTOR MARKETPLACE
+=================================== */
+
+.tutor-marketplace-page {
+  min-height: 75vh;
+  padding: 45px 7% 85px;
+  background: var(--background);
+}
+
+.marketplace-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 38px;
+}
+
+.marketplace-topbar button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.marketplace-hero {
+  padding: 42px 35px;
+  background: var(--navy);
+  border-radius: 16px;
+  color: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.marketplace-hero h1 {
+  margin: 13px 0;
+  color: var(--white);
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.marketplace-hero p {
+  max-width: 650px;
+  color: var(--white);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.marketplace-search-panel {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 25px;
+  margin-top: 25px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+}
+
+.marketplace-search-field,
+.marketplace-filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.marketplace-search-panel label {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.marketplace-search-panel input,
+.marketplace-search-panel select {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--white);
+  color: var(--text);
+  outline: none;
+}
+
+.marketplace-search-panel input:focus,
+.marketplace-search-panel select:focus {
+  border-color: var(--gold);
+}
+
+.marketplace-results {
+  margin-top: 40px;
+}
+
+.marketplace-results-heading {
+  margin-bottom: 23px;
+}
+
+.marketplace-results-heading h2 {
+  color: var(--navy);
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.marketplace-results-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.marketplace-message {
+  padding: 48px 25px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-align: center;
+}
+
+.marketplace-message h3 {
+  color: var(--navy);
+  margin: 12px 0;
+}
+
+.marketplace-message p {
+  max-width: 550px;
+  margin: 0 auto 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.marketplace-error {
+  border-color: #B42318;
+}
+
+.marketplace-empty-icon {
+  font-size: 42px;
+}
+
+.live-tutor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.live-tutor-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 25px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease;
+}
+
+.live-tutor-card:hover {
+  transform: translateY(-4px);
+}
+
+.live-tutor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.live-tutor-avatar {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.tutor-availability {
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.tutor-availability.available {
+  background: var(--background);
+  color: var(--navy);
+  border: 1px solid var(--gold);
+}
+
+.tutor-availability.unavailable {
+  background: #F3F6FA;
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+.live-tutor-card h3 {
+  margin: 0 0 6px;
+  color: var(--navy);
+  font-size: 19px;
+}
+
+.live-tutor-headline {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.live-tutor-detail {
+  margin-bottom: 14px;
+}
+
+.live-tutor-detail strong {
+  color: var(--navy);
+  font-size: 12px;
+}
+
+.live-tutor-detail p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.live-tutor-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 15px 0;
+  margin-top: 5px;
+  border-top: 1px solid var(--border);
+}
+
+.live-tutor-meta span {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.live-tutor-meta strong {
+  color: var(--navy);
+}
+
+.live-tutor-bio {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.live-tutor-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.live-tutor-footer strong {
+  color: var(--navy);
+  font-size: 15px;
+}
+
+.live-tutor-footer span {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 1000px) {
+  .live-tutor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .tutor-marketplace-page {
+    padding: 30px 6% 60px;
+  }
+
+  .marketplace-topbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .marketplace-topbar button {
+    width: 100%;
+  }
+
+  .marketplace-hero {
+    padding: 30px 22px;
+  }
+
+  .marketplace-search-panel {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .live-tutor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .marketplace-results-heading h2 {
+    font-size: 23px;
+  }
+}
+
+/* ===================================
+   EDURELAY TUTOR BOOKING WINDOW
+=================================== */
+
+.booking-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(18, 59, 105, 0.75);
+  overflow-y: auto;
+}
+
+.booking-modal {
+  position: relative;
+  width: min(100%, 620px);
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  padding: 32px;
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: 0 20px 60px rgba(18, 59, 105, 0.25);
+}
+
+.booking-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--navy);
+  font-size: 25px;
+}
+
+.booking-form-heading {
+  padding-right: 35px;
+  margin-bottom: 25px;
+}
+
+.booking-form-heading h2 {
+  margin: 12px 0;
+  color: var(--navy);
+  font-size: 26px;
+}
+
+.booking-form-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.booking-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-field label {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.booking-field input,
+.booking-field select,
+.booking-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--white);
+  color: var(--text);
+  outline: none;
+}
+
+.booking-field input:focus,
+.booking-field select:focus,
+.booking-field textarea:focus {
+  border-color: var(--gold);
+}
+
+.booking-field input:disabled {
+  background: var(--background);
+  color: var(--muted);
+}
+
+.booking-field textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.booking-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.booking-success {
+  padding: 25px 10px 10px;
+  text-align: center;
+}
+
+.booking-success-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--navy);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.booking-success h3 {
+  color: var(--navy);
+  font-size: 22px;
+}
+
+.booking-success p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 15px 0 24px;
+}
+
+.booking-success .btn {
+  width: 100%;
+}
+
+.live-tutor-footer .btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.live-tutor-footer .btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .booking-overlay {
+    padding: 10px;
+  }
+
+  .booking-modal {
+    max-height: calc(100vh - 20px);
+    padding: 25px 18px;
+  }
+
+  .booking-form-heading h2 {
+    font-size: 22px;
+  }
+
+  .booking-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .booking-form-actions .btn {
+    width: 100%;
+  }
+}
+/* BOOKING MANAGEMENT */
+
+.booking-management-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin: 32px 0 20px;
+}
+
+.booking-list {
+  display: grid;
+  gap: 20px;
+}
+
+.booking-card {
+  background: #fff;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(18, 59, 105, 0.05);
+}
+
+.booking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.booking-subject-label {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.booking-card-header h3 {
+  color: #123b69;
+  margin: 6px 0 0;
+}
+
+.booking-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.booking-status-requested {
+  background: #fff7e6;
+  color: #a16207;
+}
+
+.booking-status-confirmed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.booking-status-declined,
+.booking-status-cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.booking-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.booking-details div,
+.booking-message {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.booking-details span,
+.booking-message span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.booking-details strong {
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.booking-message {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f3f6fa;
+  border-radius: 10px;
+}
+
+.booking-message p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.6;
+}
+
+.booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.booking-empty,
+.booking-error {
+  padding: 30px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  margin: 20px 0;
+}
+
+.booking-error {
+  color: #991b1b;
+  background: #fff1f2;
+}
+
+.booking-back-button {
+  margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+  .booking-management-heading,
+  .booking-card-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .booking-details {
+    grid-template-columns: 1fr;
+  }
+}
+/* TUTOR STUDENT FEEDBACK */
+
+.tutor-feedback-section {
+  margin-top: 35px;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(18, 59, 105, 0.05);
+}
+
+.tutor-feedback-heading {
+  margin-bottom: 25px;
+}
+
+.tutor-feedback-heading h2 {
+  margin: 8px 0;
+  color: #123b69;
+  font-size: 24px;
+}
+
+.tutor-feedback-heading p {
+  color: #687789;
+  margin: 0;
+}
+
+.tutor-feedback-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.tutor-feedback-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 22px;
+  background: #f3f6fa;
+  border-radius: 12px;
+}
+
+.tutor-feedback-stat strong {
+  color: #123b69;
+  font-size: 27px;
+}
+
+.tutor-feedback-stat span,
+.tutor-feedback-stars {
+  color: #d6ad55;
+  letter-spacing: 2px;
+}
+
+.tutor-feedback-stat small {
+  color: #687789;
+  font-size: 13px;
+}
+
+.tutor-feedback-empty {
+  padding: 35px 20px;
+  text-align: center;
+  background: #f8fafc;
+  border: 1px dashed #d5dee8;
+  border-radius: 12px;
+}
+
+.tutor-feedback-empty div {
+  font-size: 35px;
+}
+
+.tutor-feedback-empty h3 {
+  color: #123b69;
+  margin: 12px 0 8px;
+}
+
+.tutor-feedback-empty p {
+  max-width: 450px;
+  margin: 0 auto;
+  color: #687789;
+  line-height: 1.6;
+}
+
+.tutor-feedback-list {
+  display: grid;
+  gap: 15px;
+}
+
+.tutor-feedback-card {
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+}
+
+.tutor-feedback-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.tutor-feedback-card-header h3 {
+  margin: 0 0 7px;
+  color: #123b69;
+  font-size: 16px;
+}
+
+.tutor-feedback-rating {
+  padding: 5px 10px;
+  color: #123b69;
+  background: #f3f6fa;
+  border-radius: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tutor-feedback-card > p {
+  margin: 0;
+  color: #596879;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .tutor-feedback-section {
+    padding: 20px 15px;
+  }
+
+  .tutor-feedback-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .tutor-feedback-card-header {
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   EDURELAY COURSE CONTENT MANAGER
+   Professional LMS Interface
+========================================= */
+
+.course-content-manager {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 28px;
+  color: #172554;
+  background: #f8fafc;
+  border-radius: 18px;
+}
+
+.course-content-manager > button:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #fff;
+  color: #1e3a8a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.course-content-manager > button:first-child:hover {
+  background: #eff6ff;
+  border-color: #1e40af;
+}
+
+.course-content-manager header {
+  padding: 28px;
+  margin-bottom: 26px;
+  color: #fff;
+  background: linear-gradient(120deg, #102a56, #1e40af);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 35, 75, 0.12);
+}
+
+.course-content-manager header h2 {
+  margin: 0 0 10px;
+  font-size: 26px;
+  font-weight: 750;
+  color: #fff;
+}
+
+.course-content-manager header h3 {
+  margin: 0 0 8px;
+  color: #facc15;
+  font-size: 19px;
+}
+
+.course-content-manager header p {
+  margin: 0;
+  color: #dbeafe;
+  line-height: 1.6;
+}
+
+.content-manager-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.content-modules,
+.content-lessons {
+  min-width: 0;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e5eaf2;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.content-modules > h3,
+.content-lessons > h3 {
+  margin: 0 0 20px;
+  color: #142d55;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.content-module,
+.content-lesson {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  transition: 0.2s ease;
+}
+
+.content-module.active {
+  background: #eff6ff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.08);
+}
+
+.content-module > button:first-child {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.content-module strong,
+.content-lesson strong {
+  color: #172554;
+  font-size: 14px;
+}
+
+.content-module span {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.content-lesson p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.content-form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 20px;
+  margin-top: 22px;
+  background: #f8fafc;
+  border: 1px solid #e5eaf2;
+  border-radius: 12px;
+}
+
+.content-form h4 {
+  margin: 0 0 5px;
+  color: #17345f;
+  font-size: 16px;
+}
+
+.content-form input:not([type="checkbox"]),
+.content-form textarea,
+.content-form select {
+  width: 100%;
+  padding: 12px 14px;
+  color: #1e293b;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.content-form input:focus,
+.content-form textarea:focus,
+.content-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.content-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.content-form label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.content-form button[type="submit"] {
+  padding: 13px 18px;
+  color: #fff;
+  background: #173b73;
+  border: none;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.content-form button[type="submit"]:hover {
+  background: #2454a0;
+  transform: translateY(-1px);
+}
+
+.content-form button:disabled,
+.content-module button:disabled,
+.content-lesson button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.content-module > button:last-child,
+.content-lesson > button {
+  padding: 8px 12px;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.content-module > button:last-child:hover,
+.content-lesson > button:hover {
+  background: #fee2e2;
+}
+
+.content-lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.content-lesson > div {
+  min-width: 0;
+}
+
+.content-lesson span {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 9px;
+  color: #166534;
+  background: #dcfce7;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.course-content-manager .courses-error {
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  color: #991b1b;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+}
+
+.course-content-manager .courses-success {
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  color: #166534;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 9px;
+}
+
+@media (max-width: 850px) {
+  .content-manager-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .course-content-manager {
+    padding: 14px;
+  }
+
+  .course-content-manager header {
+    padding: 21px;
+  }
+
+  .course-content-manager header h2 {
+    font-size: 22px;
+  }
+
+  .content-modules,
+  .content-lessons {
+    padding: 17px;
+  }
+
+  .content-form {
+    padding: 15px;
+  }
+
+  .content-module,
+  .content-lesson {
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   EDURELAY — REDESIGNED MY COURSES
+========================================= */
+
+.my-courses {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 38px;
+  color: var(--text);
+}
+
+.my-courses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 32px;
+}
+
+.my-courses-eyebrow {
+  color: #b68a32;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.my-courses-heading h2 {
+  margin: 9px 0;
+  color: var(--navy);
+  font-size: clamp(27px, 4vw, 36px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.my-courses-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.create-course-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 21px;
+  border: none;
+  border-radius: 9px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.create-course-button:hover {
+  background: #24548a;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(18, 59, 105, 0.15);
+}
+
+.create-course-button span {
+  color: var(--gold);
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* Statistics */
+
+.course-statistics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 38px;
+}
+
+.course-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 22px 19px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  box-shadow: 0 4px 15px rgba(18, 59, 105, 0.045);
+  transition: 0.2s ease;
+}
+
+.course-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.course-stat-icon {
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #f1f5f9;
+  color: var(--navy);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.course-stat-card.published .course-stat-icon {
+  color: #16734a;
+  background: #eaf7ef;
+}
+
+.course-stat-card.drafts .course-stat-icon {
+  color: #a36b16;
+  background: #fff6e5;
+}
+
+.course-stat-card.archived .course-stat-icon {
+  color: #64748b;
+  background: #f1f5f9;
+}
+
+.course-stat-card > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.course-stat-card span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.course-stat-card strong {
+  color: var(--navy);
+  font-size: 27px;
+  line-height: 1.2;
+}
+
+.course-stat-card small {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+/* Course toolbar */
+
+.courses-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-bottom: 19px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.courses-toolbar h3 {
+  margin: 0 0 6px;
+  color: var(--navy);
+  font-size: 19px;
+}
+
+.courses-toolbar p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Filters */
+
+.course-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.course-filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 15px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.course-filters button:hover {
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+.course-filters button.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.course-filters button span {
+  display: inline-grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 4px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 10px;
+}
+
+/* Course grid */
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 23px;
+  align-items: stretch;
+}
+
+.managed-course {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(18, 59, 105, 0.05);
+  transition: 0.2s ease;
+}
+
+.managed-course:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(18, 59, 105, 0.09);
+}
+
+.managed-course-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.managed-course-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 17px;
+  border-top: 1px solid #edf0f4;
+  background: #fcfdff;
+}
+
+.managed-course-actions button {
+  flex: 1;
+  min-width: 110px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.manage-content-button {
+  color: var(--navy);
+  background: #f0f4f9;
+  border: 1px solid #dbe4ef;
+}
+
+.manage-content-button:hover {
+  background: #e2eaf4;
+  border-color: var(--navy);
+}
+
+.publish-course-button {
+  color: #fff;
+  background: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+.publish-course-button:hover {
+  background: #24548a;
+}
+
+.archive-course-button {
+  color: #a16207;
+  background: #fff8e9;
+  border: 1px solid #f1d69c;
+}
+
+.archive-course-button:hover {
+  background: #fff0cb;
+}
+
+.managed-course-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Empty state */
+
+.courses-empty {
+  padding: 65px 25px;
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 15px;
+}
+
+.courses-empty-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  border-radius: 16px;
+  background: #f1f5f9;
+  color: var(--navy);
+  font-size: 30px;
+}
+
+.courses-empty h3 {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 21px;
+}
+
+.courses-empty p {
+  max-width: 480px;
+  margin: 0 auto 22px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Loading state */
+
+.courses-loading {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--navy);
+}
+
+.courses-loading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.courses-loading-spinner {
+  width: 35px;
+  height: 35px;
+  border: 3px solid #e2e8f0;
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: courses-spin 0.8s linear infinite;
+}
+
+@keyframes courses-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive layout */
+
+@media (max-width: 1050px) {
+  .course-statistics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .my-courses {
+    padding: 25px 17px;
+  }
+
+  .my-courses-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .create-course-button {
+    width: 100%;
+  }
+
+  .courses-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .course-filters {
+    width: 100%;
+  }
+
+  .course-filters button {
+    flex: 1;
+    justify-content: center;
+    padding: 10px 8px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 450px) {
+  .course-statistics {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .course-stat-card {
+    padding: 15px 11px;
+    gap: 9px;
+  }
+
+  .course-stat-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  .course-stat-card strong {
+    font-size: 23px;
+  }
+
+  .course-stat-card small {
+    font-size: 9px;
+  }
+
+  .managed-course-actions {
+    flex-direction: column;
+  }
+
+  .managed-course-actions button {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   EDURELAY - COURSE CARD DESIGN
+========================================= */
+
+.managed-course .course-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+  border: none;
+  border-radius: 0;
+}
+
+.managed-course .course-card-image {
+  position: relative;
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  background: #edf2f8;
+}
+
+.managed-course .course-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.managed-course:hover .course-card-image img {
+  transform: scale(1.04);
+}
+
+.managed-course .course-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #123b69, #24548a);
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.managed-course .course-status {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #fff;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.managed-course .course-status.published {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.managed-course .course-status.draft {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.managed-course .course-status.archived {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.managed-course .course-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 21px;
+}
+
+.managed-course .course-category {
+  color: #b68a32;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.managed-course .course-card-content h3 {
+  margin: 10px 0;
+  color: #123b69;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.managed-course .course-description {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.managed-course .course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 13px 0;
+}
+
+.managed-course .course-meta span {
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.managed-course .course-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 16px;
+  margin-top: auto;
+  border-top: 1px solid #edf0f4;
+}
+
+.managed-course .course-card-footer > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.managed-course .course-card-footer strong {
+  color: #123b69;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.managed-course .course-card-footer small {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.managed-course .course-card-actions button {
+  padding: 9px 15px;
+  border: 1px solid #dbe4ef;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #123b69;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.managed-course .course-card-actions button:hover {
+  background: #123b69;
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .managed-course .course-card-image {
+    height: 165px;
+  }
+
+  .managed-course .course-card-content {
+    padding: 16px;
+  }
+}
+
+/* =========================================
+   EDURELAY STUDENT COURSE MARKETPLACE
+========================================= */
+
+.course-marketplace {
+  width: 100%;
+  padding: 28px;
+  border-radius: 18px;
+  background: var(--surface, #ffffff);
+}
+
+.course-marketplace-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.marketplace-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.course-marketplace-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.course-marketplace-header p {
+  max-width: 560px;
+  margin: 0;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.marketplace-course-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 125px;
+  padding: 18px;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  background: #eff6ff;
+}
+
+.marketplace-course-count strong {
+  color: #1d4ed8;
+  font-size: 28px;
+}
+
+.marketplace-course-count span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.course-marketplace-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.course-search-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 220px;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #dbe2ea;
+  border-radius: 9px;
+  background: #ffffff;
+}
+
+.course-search-wrapper span {
+  color: #64748b;
+  font-size: 24px;
+}
+
+.course-search-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #172033;
+  font-size: 13px;
+}
+
+.course-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.course-filter-group select {
+  min-width: 130px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #dbe2ea;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #334155;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.course-results-heading {
+  margin-bottom: 16px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.course-results-heading strong {
+  color: #172033;
+}
+
+.course-marketplace .courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.course-marketplace .course-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-marketplace .course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+}
+
+.course-marketplace .course-card-image {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+  background: #eff6ff;
+}
+
+.course-marketplace .course-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.course-marketplace .course-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.course-marketplace .course-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 18px;
+}
+
+.course-marketplace .course-category {
+  align-self: flex-start;
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.course-marketplace .course-card-content h3 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.course-marketplace .course-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0 0 15px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.course-marketplace .course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding: 12px 0;
+  border-top: 1px solid #f1f5f9;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.course-marketplace .course-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.course-marketplace .course-card-footer strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #1d4ed8;
+  font-size: 16px;
+}
+
+.course-marketplace .course-card-footer small {
+  display: block;
+  color: #64748b;
+  font-size: 10px;
+}
+
+.course-marketplace .course-card-actions button {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.course-marketplace .course-card-actions button:hover {
+  background: #1d4ed8;
+}
+
+.course-marketplace .courses-empty,
+.course-marketplace .courses-loading {
+  padding: 55px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.course-marketplace .courses-empty h3 {
+  margin-bottom: 9px;
+  color: #172033;
+}
+
+.course-marketplace .courses-empty button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .course-marketplace .courses-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .course-marketplace {
+    padding: 16px;
+  }
+
+  .course-marketplace-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .course-marketplace-header h2 {
+    font-size: 24px;
+  }
+
+  .marketplace-course-count {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .course-marketplace-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .course-filter-group {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+/* ========================================
+   EDURELAY COURSE ENROLMENT
+======================================== */
+
+.course-enrollment {
+  width: 100%;
+  padding: 32px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.course-enrollment-card {
+  width: 100%;
+  max-width: 760px;
+  background: var(--white, #ffffff);
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: var(--shadow, 0 10px 35px rgba(15, 23, 42, 0.07));
+  color: var(--navy, #172033);
+}
+
+.enrollment-header {
+  margin-bottom: 26px;
+}
+
+.enrollment-label {
+  display: inline-block;
+  color: var(--navy, #123b69);
+  background: rgba(212, 175, 55, 0.15);
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.enrollment-header h2 {
+  font-size: clamp(23px, 4vw, 30px);
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 0 0 10px;
+  color: var(--navy, #172033);
+}
+
+.enrollment-header p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted, #64748b);
+  margin: 0;
+}
+
+/* COURSE SUMMARY */
+
+.enrollment-course-summary {
+  background: var(--background, #f8fafc);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.enrollment-course-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.enrollment-course-tag {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(212, 175, 55, 0.18);
+  color: var(--navy, #123b69);
+  border-radius: 30px;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.enrollment-price {
+  color: var(--navy, #123b69);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.enrollment-course-summary h3 {
+  color: var(--navy, #172033);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+
+/* INSTRUCTOR */
+
+.enrollment-instructor {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border, #e2e8f0);
+  margin: 0 0 22px;
+}
+
+.enrollment-instructor span {
+  color: var(--muted, #64748b);
+  font-size: 12px;
+}
+
+.enrollment-instructor strong {
+  color: var(--navy, #172033);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* BENEFITS */
+
+.enrollment-benefits h4 {
+  color: var(--navy, #172033);
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0 0 16px;
+}
+
+.enrollment-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.benefit-check {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.18);
+  color: var(--navy, #123b69);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.enrollment-benefit p {
+  color: var(--muted, #475569);
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 1px 0 0;
+}
+
+/* ERROR */
+
+.course-enrollment .courses-error {
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* CONFIRMATION */
+
+.enrollment-confirmation {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 12px;
+  background: var(--white, #ffffff);
+  cursor: pointer;
+  margin-bottom: 22px;
+}
+
+.enrollment-confirmation input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  accent-color: var(--navy, #123b69);
+  cursor: pointer;
+}
+
+.enrollment-confirmation span {
+  color: var(--muted, #475569);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.course-form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.course-form-actions button {
+  min-height: 48px;
+  border-radius: 10px;
+  padding: 12px 22px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.course-cancel-button {
+  background: transparent;
+  color: var(--navy, #334155);
+  border: 1px solid var(--border, #cbd5e1);
+}
+
+.course-cancel-button:hover:not(:disabled) {
+  background: var(--background, #f1f5f9);
+}
+
+.course-enroll-submit {
+  background: var(--navy, #123b69);
+  color: #ffffff;
+  border: 1px solid var(--navy, #123b69);
+  flex: 1;
+}
+
+.course-enroll-submit:hover:not(:disabled) {
+  background: #0d2d50;
+  border-color: #0d2d50;
+  transform: translateY(-1px);
+}
+
+.course-form-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* NOTICE */
+
+.enrollment-notice {
+  margin: 22px 0 0;
+  padding-top: 17px;
+  border-top: 1px solid var(--border, #e2e8f0);
+  color: var(--muted, #64748b);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+  .course-enrollment {
+    padding: 18px 10px;
+  }
+
+  .course-enrollment-card {
+    padding: 21px 17px;
+    border-radius: 15px;
+  }
+
+  .enrollment-course-summary {
+    padding: 18px;
+  }
+
+  .enrollment-course-summary h3 {
+    font-size: 18px;
+  }
+
+  .course-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .course-form-actions button {
+    width: 100%;
+  }
+}
+
+  .course-filter-group select {
+    width: 100%;
+  }
+
+  .course-marketplace .courses-grid {
+    grid-template-columns: 1fr;
+  }
+}

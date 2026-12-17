@@ -1,0 +1,290 @@
+
+/* ========================================
+   EDURELAY COURSE ENROLMENT
+======================================== */
+
+.course-enrollment {
+  width: 100%;
+  padding: 32px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.course-enrollment-card {
+  width: 100%;
+  max-width: 760px;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.07);
+  color: var(--text-primary, #172033);
+}
+
+/* HEADER */
+
+.enrollment-header {
+  margin-bottom: 26px;
+}
+
+.enrollment-label {
+  display: inline-block;
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.enrollment-header h2 {
+  font-size: clamp(23px, 4vw, 30px);
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 0 0 10px;
+  color: var(--text-primary, #172033);
+}
+
+.enrollment-header p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-secondary, #64748b);
+  margin: 0;
+}
+
+/* COURSE SUMMARY */
+
+.enrollment-course-summary {
+  background: var(--surface-bg, #f8fafc);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.enrollment-course-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.enrollment-course-tag {
+  display: inline-flex;
+  align-items: center;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 30px;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.enrollment-price {
+  color: #15803d;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.enrollment-course-summary h3 {
+  color: var(--text-primary, #172033);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+
+/* INSTRUCTOR */
+
+.enrollment-instructor {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+  margin: 0 0 22px;
+}
+
+.enrollment-instructor span {
+  color: var(--text-secondary, #64748b);
+  font-size: 12px;
+}
+
+.enrollment-instructor strong {
+  color: var(--text-primary, #172033);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* BENEFITS */
+
+.enrollment-benefits h4 {
+  color: var(--text-primary, #172033);
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0 0 16px;
+}
+
+.enrollment-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.benefit-check {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.enrollment-benefit p {
+  color: var(--text-secondary, #475569);
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 1px 0 0;
+}
+
+/* ERROR */
+
+.course-enrollment .courses-error {
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* CONFIRMATION */
+
+.enrollment-confirmation {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 12px;
+  background: var(--card-bg, #ffffff);
+  cursor: pointer;
+  margin-bottom: 22px;
+}
+
+.enrollment-confirmation input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+.enrollment-confirmation span {
+  color: var(--text-secondary, #475569);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.course-form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.course-form-actions button {
+  min-height: 48px;
+  border-radius: 10px;
+  padding: 12px 22px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.course-cancel-button {
+  background: transparent;
+  color: var(--text-primary, #334155);
+  border: 1px solid var(--border-color, #cbd5e1);
+}
+
+.course-cancel-button:hover:not(:disabled) {
+  background: var(--surface-bg, #f1f5f9);
+}
+
+.course-enroll-submit {
+  background: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+  flex: 1;
+}
+
+.course-enroll-submit:hover:not(:disabled) {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.course-form-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* NOTICE */
+
+.enrollment-notice {
+  margin: 22px 0 0;
+  padding-top: 17px;
+  border-top: 1px solid var(--border-color, #e2e8f0);
+  color: var(--text-secondary, #64748b);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+  .course-enrollment {
+    padding: 18px 10px;
+  }
+
+  .course-enrollment-card {
+    padding: 21px 17px;
+    border-radius: 15px;
+  }
+
+  .enrollment-course-summary {
+    padding: 18px;
+  }
+
+  .enrollment-course-summary h3 {
+    font-size: 18px;
+  }
+
+  .course-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .course-form-actions button {
+    width: 100%;
+  }
+}
