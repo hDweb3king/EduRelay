@@ -39,3 +39,5 @@ amplifyconfiguration*
 
 # Local backup files
 *.bak
+
+!amplify_outputs.json
